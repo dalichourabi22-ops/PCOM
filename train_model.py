@@ -6,21 +6,26 @@ from sklearn.model_selection import GroupShuffleSplit
 from sklearn.metrics import mean_absolute_error, mean_poisson_deviance
 from features import TARGET_COLUMNS, engineer_features
 
-TRAINING_CSV = "training_data.csv"
+TRAINING_CSV = "dataset3.csv"
 MODEL_ARTIFACT_PATH = "models/xgb_vulnerability_models.joblib"
+
 
 
 def build_model(base_score: float) -> xgb.XGBRegressor:
     return xgb.XGBRegressor(
         objective="count:poisson",
         n_estimators=1000,
-        max_depth=4,
+        max_depth=3,
         learning_rate=0.03,
         subsample=0.8,
         colsample_bytree=0.8,
+        min_child_weight=3,
+        reg_lambda=2.0,
         base_score=base_score,
         random_state=42,
+        eval_metric="mae",
     )
+
 
 
 def train_and_save_models():
