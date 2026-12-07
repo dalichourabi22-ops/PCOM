@@ -15,8 +15,9 @@ load_dotenv()
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN") 
 
 PACKAGES_TO_PROCESS =packages = [
- "lint-staged"
-]
+ "@conform-to/dom"
+ ]
+
 
 
 # ==========================================
