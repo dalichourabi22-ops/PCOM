@@ -15,7 +15,7 @@ load_dotenv()
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN") 
 
 PACKAGES_TO_PROCESS =packages = [
- "@conform-to/dom"
+ "js-toml"
  ]
 
 

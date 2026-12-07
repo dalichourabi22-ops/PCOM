@@ -1,35 +1,35 @@
 {
   "target_ghsa_low_count_90d": {
     "config": "poisson_strong_reg",
-    "cv_mae": 0.040311658329150325,
-    "cv_poisson_deviance": 0.20804280895981384,
-    "baseline_mae": 0.1379932780340411,
-    "baseline_poisson_deviance": 0.32856981950043446,
-    "zero_share": 0.9211684673869548
+    "cv_mae": 0.038985117118128534,
+    "cv_poisson_deviance": 0.21037784638608434,
+    "baseline_mae": 0.1294310590807111,
+    "baseline_poisson_deviance": 0.33065195269955183,
+    "zero_share": 0.9277461947551806
   },
   "target_ghsa_moderate_count_90d": {
     "config": "poisson_strong_reg",
-    "cv_mae": 0.299135729839747,
-    "cv_poisson_deviance": 0.8335632907008335,
-    "baseline_mae": 1.1199899421494277,
-    "baseline_poisson_deviance": 2.3502034686720377,
-    "zero_share": 0.7200880352140856
+    "cv_mae": 0.275899748336197,
+    "cv_poisson_deviance": 0.7618602973878271,
+    "baseline_mae": 1.0230162837482946,
+    "baseline_poisson_deviance": 2.114308753886204,
+    "zero_share": 0.7434439757931414
   },
   "target_ghsa_high_count_90d": {
     "config": "poisson_strong_reg",
-    "cv_mae": 0.24521023507627543,
-    "cv_poisson_deviance": 1.2154117552930799,
-    "baseline_mae": 0.6151901749044845,
-    "baseline_poisson_deviance": 1.357713057340943,
-    "zero_share": 0.7004801920768308
+    "cv_mae": 0.22959718114125374,
+    "cv_poisson_deviance": 0.9470655198966046,
+    "baseline_mae": 0.5774618860595481,
+    "baseline_poisson_deviance": 1.2931436926072122,
+    "zero_share": 0.7254722171281863
   },
   "target_ghsa_critical_count_90d": {
     "config": "poisson_strong_reg",
-    "cv_mae": 0.03489897818532186,
-    "cv_poisson_deviance": 0.20581320797466623,
-    "baseline_mae": 0.09841606760583878,
-    "baseline_poisson_deviance": 0.2834484749103359,
-    "zero_share": 0.949779911964786
+    "cv_mae": 0.03377362638320788,
+    "cv_poisson_deviance": 0.2131601680854519,
+    "baseline_mae": 0.0912672671491008,
+    "baseline_poisson_deviance": 0.2741598504701176,
+    "zero_share": 0.953970291582615
   },
   "target_ghsa_unknown_count_90d": {
     "constant_zero": true
